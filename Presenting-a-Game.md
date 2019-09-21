@@ -1,6 +1,6 @@
 As a minimun we should share:
 
-<img src="/ignacio-alorre/UnityPrototyping/blob/master/_Images/TextClass/gp.png" alt="gp" width="600"/>
+<img src="/ignacio-alorre/UnityPrototyping/blob/master/_Images/gp.png" alt="gp" width="600"/>
 
 Besides that a small set of points like:
 
